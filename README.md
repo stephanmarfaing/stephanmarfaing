@@ -2,9 +2,13 @@
 
 # Bonjour, je suis Stéphan 👋
 
-🎓 En formation Développeur d'Application Python chez OpenClassrooms
+🎓 Mon parcours et ma reconversion professionnelle
 
-Après plus de 10 ans d'expérience dans le domaine de la biologie médicale et du management en santé, je me forme aujourd'hui au développement d'applications Python avec OpenClassrooms. Cette reconversion me permet de combiner mes compétences analytiques, ma rigueur professionnelle et ma passion pour la programmation.
+Fort de plus de 10 ans d'expérience en laboratoire de biologie médicale et en management en tant que cadre de santé, je suis aujourd'hui en reconversion professionnelle et me forme au métier de Développeur d'Application Python chez OpenClassrooms.
+
+Cette transition me permet de combiner mon expérience du domaine médical, mes compétences analytiques, ma rigueur professionnelle et ma passion pour la programmation.
+
+Au fil de mon parcours, j'ai développé des compétences transférables essentielles : rigueur, autonomie, esprit d'équipe, gestion des priorités et résolution de problèmes complexes, que je souhaite désormais mettre à profit dans le développement d'applications informatiques.
 
 ## 🛠️ Compétences techniques
 
@@ -16,6 +20,10 @@ Après plus de 10 ans d'expérience dans le domaine de la biologie médicale et 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Concepts :** Programmation orientée objet (POO) • Algorithmes et optimisation • Analyse des besoins • Architecture logicielle • Bases de données
+
+## 🎯 Objectif professionnel
+
+À l'issue de ma formation, je souhaite rejoindre une équipe de développement en tant que développeur Python junior afin de mettre en pratique mes compétences techniques et poursuivre ma montée en compétences dans le développement logiciel.
 
 ## 🚀 Projets principaux
 
@@ -43,17 +51,6 @@ Implémentation et comparaison de différentes approches algorithmiques afin de 
 
 **Compétences :** Python • Algorithme de force brute • Algorithme glouton • Programmation dynamique • Analyse de complexité • Optimisation des performances
 
-## 👤 Mon parcours
-
-- Plus de 10 ans d'expérience en laboratoire de biologie médicale
-- Cadre de santé
-- Développeur Python en formation chez OpenClassrooms
-
-Cette expérience professionnelle m'a permis de développer des compétences transférables essentielles : rigueur, autonomie, travail en équipe, gestion des priorités et résolution de problèmes complexes.
-
-## 🎯 Objectif professionnel
-
-À l'issue de ma formation, je souhaite rejoindre une équipe de développement en tant que développeur Python junior afin de mettre en pratique mes compétences techniques et poursuivre ma montée en compétences dans le développement logiciel.
 
 ## 📚 En cours d'apprentissage
 
