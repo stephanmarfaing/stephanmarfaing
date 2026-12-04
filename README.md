@@ -1,4 +1,4 @@
-![Bannière Stéphan Marfaing](github-banner-stephan-marfaing.png)
+![Bannière Stéphan Marfaing](github-banniere-stephan-marfaing.png)
 
 # Bonjour, je suis Stéphan 👋
 
